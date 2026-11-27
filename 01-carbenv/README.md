@@ -4,6 +4,8 @@ People on insulin estimate the carbohydrate in every meal, and a bad estimate me
 Chat models guess a total. A dietitian looks each food up: name it, weigh it, read its carbohydrate per 100 g, add up.
 CarbEnv turns that lookup into an RL environment whose reward checks the work, not just the number.
 
+[![Watch CarbEnv in 30 seconds](assets/cover.png)](assets/carbenv.mp4)
+
 ![CarbEnv data engine](assets/pipeline.png)
 
 > **Decision support, not dosing advice.** Agreement with food tables is not better glucose control; only a study with people can show that.
