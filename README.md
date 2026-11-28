@@ -11,7 +11,7 @@ Code lives here. Environments, datasets and models live on 🤗 [huggingface.co/
 
 | # | Project | What it is | Explore |
 |---|---|---|---|
-| **01** | **[CarbEnv](01-carbenv)** | Count the carbohydrate in a real meal the way a dietitian does: look each food up, weigh it, add up. A 4B model trained on verified steps goes from 54.9% to 96.2%, within four points of the best frontier models, in English, Hindi and Indian English. | [Code](01-carbenv) · [Dataset](https://huggingface.co/datasets/TrueEnvs/carbenv) · [Video](01-carbenv/assets/carbenv.mp4) |
+| **01** | **[CarbEnv](01-carbenv)** | Count the carbohydrate in a real meal the way a dietitian does: look each food up, weigh it, add up. A 4B model trained on verified steps goes from 54.9% to 96.2%, within four points of the best frontier models, in English, Hindi and Indian English. | [Code](01-carbenv) · [Dataset](https://huggingface.co/datasets/TrueEnvs/carbenv) · [Model](https://huggingface.co/TrueEnvs/carbenv-qwen3.5-4b) · [Video](01-carbenv/assets/carbenv.mp4) |
 
 ## What every project follows
 
