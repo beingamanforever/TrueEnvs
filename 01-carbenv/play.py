@@ -1,7 +1,7 @@
 """Run a model on CarbEnv with the text protocol the released model was trained on.
 
 Usage: python play.py MODEL [SPLIT] [N]   (any OpenAI-compatible server: OPENAI_BASE_URL, OPENAI_API_KEY)
-Splits: core (English), core_hi (Hindi), core_enin (Indian English), dev, train.
+Splits: core (English), core_hi (Hindi), core_enin (Indian English), core_bn, core_te, core_mr, core_ml, core_kn, core_gu, core_pa, dev, train.
 """
 
 import sys

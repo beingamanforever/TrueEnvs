@@ -18,7 +18,7 @@ CarbEnv turns that lookup into an RL environment whose reward checks the work, n
 | **Tools** | `search_foods`, `search_ingredients`, `get_food` (carbs per 100 g and household portions), `calculate`, `submit`. No tool returns a meal total. |
 | **Label** | Recomputed exactly from USDA FNDDS 2021-2023 as carbs per 100 g × grams, never from a model. |
 | **Reward** | 1 only if every food in the meal has a matching submitted item, those items add up to the total, and the total is within 7.5 g. |
-| **Splits** | `core` (150 held-out meals, frozen before training), `core_hi` (Hindi), `core_enin` (Indian English), `dev`, `train`. |
+| **Splits** | `core` (150 held-out meals, frozen before training), `core_hi` (Hindi), `core_enin` (Indian English), `core_bn`, `core_te`, `core_mr`, `core_ml`, `core_kn`, `core_gu`, `core_pa` (seven more Indian languages), `dev`, `train`. |
 
 ## Results
 
@@ -31,9 +31,10 @@ Pass@1 (%) on the held-out core. English is the mean of three runs at temperatur
 | Kimi K3.1 Pro | 96.7 | 93.1 | 95.1 |
 | Qwen3.5-9B | 94.0 | 81.0 | 78.9 |
 | Qwen3.5-4B | 54.9 | 44.8 | 51.2 |
-| **Qwen3.5-4B + CarbEnv SFT** | **96.2** | **86.2** | **90.2** |
+| **Qwen3.5-4B + CarbEnv SFT** | **96.0** | **89.7** | **92.7** |
 
-The 4B model learned the lookup from 16,541 tool-calling steps that strong models took in CarbEnv and that replay to the same reward on a fresh environment.
+The 4B model learned the lookup from 37,497 tool-calling steps that strong models took in CarbEnv and that replay to the same reward on a fresh environment.
+On seven more Indian languages it scores 79.8 (Bengali), 82.1 (Telugu), 79.8 (Marathi), 78.4 (Malayalam), 66.4 (Kannada), 84.5 (Gujarati) and 84.6 (Punjabi), 11 to 16 points above a model trained without them.
 Most of the gain is the model opening every food before it adds up:
 
 ![Why episodes fail, base vs trained](assets/failures.png)
